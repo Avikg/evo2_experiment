@@ -1,0 +1,19 @@
+# Environments & installers
+evo2_env/
+Miniconda*
+*.sh
+
+# Python / CUDA binaries
+*.whl
+*.so
+*.bin
+transformer_engine*
+
+# Data / models
+data/
+datasets/
+checkpoints/
+models/
+*.pt
+*.pth
+*.ckpt

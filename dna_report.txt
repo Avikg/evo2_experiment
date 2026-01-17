@@ -1,0 +1,27 @@
+======================================================================
+EVO2 DNA GENERATION REPORT
+======================================================================
+
+Input: ATTC
+Length: 11 tokens
+Generation time: 1.33s
+
+Output Sequence:
+CAGATTATAAC
+
+======================================================================
+STATISTICS
+======================================================================
+Length: 11 bp
+GC Content: 27.3%
+Classification: Very AT-rich (weak bonds, easy to denature)
+Melting Temperature: ~28°C
+
+Base Composition:
+  A: 5 (45.5%)
+  C: 2 (18.2%)
+  G: 1 (9.1%)
+  T: 3 (27.3%)
+
+Motifs Found:
+  • TAA (Stop codon)

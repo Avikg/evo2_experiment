@@ -1,0 +1,6 @@
+Input: ATTC
+Length: 10 tokens
+Output:
+CTCACGATAG
+
+GC Content: 50.0%
